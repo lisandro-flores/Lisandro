@@ -3,38 +3,92 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio | Lisandro Flores Ortega</title>
-    <meta name="description" content="Portafolio de Lisandro Flores Ortega – Full Stack Developer con experiencia en React, Angular, Node.js y TypeScript." />
+    <title>Portafolio | Lisandro Flores Ortega — Full Stack Engineer</title>
+    <meta
+      name="description"
+      content="Portafolio de Lisandro Flores Ortega – Full Stack Engineer con experiencia en React, Angular, Node.js, NestJS, TypeScript y Go."
+    />
     <meta name="author" content="Lisandro Flores Ortega" />
-    <meta name="theme-color" content="#0b0f14" />
+    <meta name="theme-color" content="#0a0d12" />
     <link rel="canonical" href="https://lisandro-flores.github.io/Lisandro/" />
 
+    <!-- Inicializar tema e idioma antes del primer render para evitar parpadeos -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('theme');
+          var theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f6f0' : '#0a0d12');
+
+          var params = new URLSearchParams(window.location.search);
+          var queryLang = params.get('lang');
+          var savedLang = localStorage.getItem('lang');
+          var lang =
+            queryLang === 'en' || queryLang === 'es'
+              ? queryLang
+              : savedLang === 'en' || savedLang === 'es'
+                ? savedLang
+                : 'es';
+          document.documentElement.setAttribute('lang', lang);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.setAttribute('lang', 'es');
+        }
+      })();
+    </script>
+
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f8cff'/%3E%3Cpath d='M11 12l-5 4 5 4M21 12l5 4-5 4M18 10l-4 12' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='6,2 30,2 30,26 26,30 2,30 2,6' fill='%230a0d12' stroke='%232f8cff' stroke-width='2'/%3E%3Cpath d='M9 9h3v11h6v3H9V9zm10 0h7v3h-4v3h3.5v3H19v5h-3V9h3z' fill='%23f4f4ed'/%3E%3Ccircle cx='25' cy='23' r='2.2' fill='%23c8ff00'/%3E%3C/svg%3E"
+    />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Portafolio | Lisandro Flores Ortega" />
-    <meta property="og:description" content="Full Stack Developer con experiencia en React, Angular, Node.js, NestJS y TypeScript." />
+    <meta property="og:title" content="Portafolio | Lisandro Flores Ortega — Full Stack Engineer" />
+    <meta
+      property="og:description"
+      content="Full Stack Engineer con experiencia en React, Angular, Node.js, NestJS, TypeScript y Go."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lisandro-flores.github.io/Lisandro/foto-perfil.jpg" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:site_name" content="Lisandro Flores Ortega" />
+    <meta property="og:image" content="https://lisandro-flores.github.io/Lisandro/og-image.jpg" />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+    <meta property="og:image:alt" content="Portafolio Full Stack de Lisandro Flores Ortega" />
     <meta property="og:url" content="https://lisandro-flores.github.io/Lisandro/" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Portafolio | Lisandro Flores Ortega" />
-    <meta name="twitter:description" content="Full Stack Developer con experiencia en React, Angular, Node.js, NestJS y TypeScript." />
-    <meta name="twitter:image" content="https://lisandro-flores.github.io/Lisandro/foto-perfil.jpg" />
+    <meta name="twitter:title" content="Lisandro Flores Ortega — Full Stack Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full Stack Engineer con experiencia en React, Angular, Node.js, NestJS, TypeScript y Go."
+    />
+    <meta name="twitter:image" content="https://lisandro-flores.github.io/Lisandro/og-image.jpg" />
 
-    <!-- Tipografía: Poppins -->
+    <!-- Tipografía moderna de ingeniería: Space Grotesk + Geist + Geist Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Geist:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Iconos Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
   <body>
-    <a class="skip-link" href="#main">Saltar al contenido</a>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

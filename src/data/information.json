@@ -1,104 +1,1352 @@
 {
-  "personal": {
-    "nombre": "Lisandro Flores Ortega",
-    "titulo": "Full Stack Developer | React · Angular · Node.js · NestJS · TypeScript",
-    "fotoPerfil": "foto-perfil.jpg",
-    "email": "lisandroflores23027@gmail.com",
-    "cvPdf": "CV_LisandroFlores.pdf"
-  },
-  "redes": {
-    "linkedin": "https://www.linkedin.com/in/lisandro-flores/",
-    "github": "https://github.com/lisandro-flores"
-  },
-  "sobreMi": {
-    "parrafos": [
-      "Desarrollador Full Stack e Ingeniero en Desarrollo y Gestión de Software, con experiencia construyendo interfaces web responsivas con React, Angular, TypeScript y Tailwind CSS, además de APIs REST escalables con Node.js y NestJS.",
-      "He desarrollado y publicado plataformas SaaS y sistemas web: diseñé y construí de punta a punta NgiCaja (punto de venta B2B disponible en web, PWA y Android, actualmente en validación piloto acompañada, con operación Offline-First, 109 endpoints y 979 pruebas automatizadas), y en Digyto Solutions desarrollé módulos de facturación multimoneda con Stripe y arquitectura en Angular dentro de un equipo Scrum. Me enfoco en código modular, alta confiabilidad operativa y pipelines de CI/CD con Docker y Linux."
-    ]
-  },
-  "habilidades": [
-    {
-      "categoria": "Lenguajes de Programación",
-      "items": ["TypeScript", "JavaScript", "Go", "SQL"]
+  "es": {
+    "personal": {
+      "nombre": "Lisandro Flores Ortega",
+      "nombreCorto": "Lisandro Flores",
+      "rol": "Full Stack Engineer",
+      "titulo": "Full Stack Engineer · React · Angular · Node.js · NestJS · TypeScript · Go",
+      "fotoPerfil": "foto-perfil.jpg",
+      "email": "lisandroflores23027@gmail.com",
+      "ubicacion": "Puebla, México",
+      "disponibilidad": "Disponible para oportunidades remotas e híbridas",
+      "disponibilidadCorta": "Disponible · Remoto / Híbrido",
+      "hudRoleTag": "ING. SOFTWARE",
+      "hudZoneTag": "MX // UTC-6",
+      "cvPdf": "CV_LisandroFlores.pdf"
     },
-    {
-      "categoria": "Backend",
-      "items": ["Node.js", "NestJS", "Express", "REST APIs", "WebSockets (Socket.io)", "Webhooks", "JWT", "RBAC", "Go"]
+    "redes": {
+      "linkedin": "https://www.linkedin.com/in/lisandro-flores/",
+      "github": "https://github.com/lisandro-flores"
     },
-    {
-      "categoria": "Frontend",
-      "items": ["TypeScript", "React", "Angular", "Astro", "Vite", "Tailwind CSS", "React Query", "IndexedDB (Dexie)", "Capacitor", "Next.js", "HTML", "CSS"]
+    "hero": {
+      "eyebrow": "PORTAFOLIO // FULL STACK & SISTEMAS",
+      "greeting": "Hola, soy Lisandro Flores",
+      "headlineLead": "Lisandro Flores",
+      "headlineAccent": "Full Stack Engineer.",
+      "summary": "Construyo plataformas SaaS, interfaces Offline-First y APIs de alto rendimiento diseñadas para operar con confiabilidad en producción.",
+      "coreStack": ["TypeScript", "React", "Angular", "NestJS", "PostgreSQL", "Go", "Docker"],
+      "coreStackAria": "Tecnologías principales",
+      "portraitBadge": "LIVE",
+      "timeZoneLabel": "CST",
+      "metricsAria": "Métricas destacadas de ingeniería",
+      "metrics": [
+        {
+          "id": "go-benchmark",
+          "value": "19,037",
+          "unit": "req/s",
+          "label": "Benchmark en Go · 0% fallos",
+          "detail": "CLI de carga (100 clientes): p99 31 ms y ~46 MiB RAM"
+        },
+        {
+          "id": "automated-tests",
+          "value": "979",
+          "unit": "tests",
+          "label": "Pruebas automatizadas",
+          "detail": "Vitest, Jest, Supertest y Cypress en CI/CD"
+        },
+        {
+          "id": "ngicaja-apis",
+          "value": "109",
+          "unit": "APIs",
+          "label": "Endpoints en NgiCaja",
+          "detail": "26 módulos NestJS multi-tenant ACID"
+        },
+        {
+          "id": "engineering-gpa",
+          "value": "9.45",
+          "unit": "/ 10",
+          "label": "Promedio Ingeniería",
+          "detail": "Ing. en Desarrollo y Gestión de Software"
+        }
+      ]
     },
-    {
-      "categoria": "Bases de Datos",
-      "items": ["PostgreSQL", "Supabase", "Redis", "MySQL", "SQL", "Prisma ORM", "Sequelize", "MongoDB"]
+    "sobreMi": {
+      "manifesto": {
+        "antes": "Código modular, arquitectura",
+        "destacado1": "Offline-First",
+        "medio": "y APIs diseñadas para operar sin",
+        "destacado2": "fricción",
+        "despues": "en producción."
+      },
+      "parrafos": [
+        "Desarrollador Full Stack e Ingeniero en Desarrollo y Gestión de Software con experiencia en el ciclo completo de producto: desde el modelado de bases de datos SQL y APIs REST seguras (NestJS, Express, PostgreSQL, Go) hasta interfaces web y móviles responsivas con React, Angular, TypeScript y Tailwind CSS.",
+        "He llevado plataformas SaaS y sistemas institucionales a entornos publicados y de validación piloto, integrando pagos y suscripciones con Stripe, operación Offline-First con IndexedDB, seguridad OWASP Top 10, suites extensas de pruebas automatizadas y despliegues continuos con Docker y Linux."
+      ],
+      "pillars": [
+        {
+          "code": "01 // FRONTEND & OFFLINE-FIRST",
+          "icon": "fa-solid fa-laptop-code",
+          "title": "Interfaces rápidas y resilientes",
+          "description": "Aplicaciones web, PWA y móviles instalables que siguen operando sin internet mediante sincronización local en IndexedDB, Web Workers y experiencia cuidada.",
+          "stack": ["React 18 / 19", "Angular", "Astro", "TypeScript", "IndexedDB", "Capacitor"]
+        },
+        {
+          "code": "02 // BACKEND, PAGOS & CONCURRENCIA",
+          "icon": "fa-solid fa-server",
+          "title": "APIs modulares y alto throughput",
+          "description": "Arquitecturas multi-tenant con transacciones ACID, llaves de idempotencia, WebSockets en tiempo real, suscripciones con Stripe y servicios concurrentes en Go.",
+          "stack": ["NestJS", "Node.js", "Go · Gin", "PostgreSQL", "Redis", "Stripe"]
+        },
+        {
+          "code": "03 // CALIDAD, SEGURIDAD & DEVOPS",
+          "icon": "fa-solid fa-shield-halved",
+          "title": "Testing E2E y despliegue continuo",
+          "description": "Cobertura automatizada de extremo a extremo, controles OWASP Top 10, respaldos cifrados y pipelines CI/CD reproducibles sobre contenedores Linux.",
+          "stack": ["Vitest", "Jest", "Cypress", "Playwright", "Docker", "Traefik · OCI"]
+        }
+      ]
     },
-    {
-      "categoria": "Calidad y herramientas",
-      "items": ["Docker", "Linux", "Oracle Cloud (OCI)", "Traefik", "Sentry", "Prometheus/Grafana", "Git/GitHub", "CI/CD", "Jest", "Vitest", "Supertest", "Cypress", "Playwright", "Scrum"]
-    },
-    {
-      "categoria": "Idiomas",
-      "items": ["Español (Nativo)", "Inglés (Lectura y documentación técnica)"]
+    "experiencia": [
+      {
+        "id": "proptech",
+        "empresa": "Plataforma SaaS multi-tenant (PropTech)",
+        "puesto": "Desarrollador Full Stack (Contrato por proyecto)",
+        "periodo": "nov 2026 – presente",
+        "ubicacion": "Remoto",
+        "actual": true,
+        "resumen": "Desarrollo y estabilización de plataforma SaaS multi-tenant con React, TypeScript, Node.js/Express, Drizzle ORM y PostgreSQL 16 (RLS) bajo TDD y PRs pequeños.",
+        "resumenMetrica": "10 tickets QA/PO · 16 PRs · PostgreSQL RLS",
+        "metrics": [
+          { "value": "10", "label": "tickets QA y PO" },
+          { "value": "16 PRs", "label": "<400 líneas CI verde" },
+          { "value": "PG 16", "label": "RLS + atómicas" }
+        ],
+        "logros": [
+          "Eliminé condiciones de carrera en transiciones de reservas mediante actualizaciones condicionales atómicas en PostgreSQL 16 (aislamiento RLS), Node.js/Express y Drizzle ORM, validadas con pruebas deterministas de bloqueo de fila.",
+          "Corregí errores 500 en filtros ORM/enum, flujos de correo transaccional (BullMQ/SendGrid) y un defecto de zonas horarias en calendario; implementé paginación en servidor, contratos compartidos cliente-servidor (Zod + satisfies) y ajuste responsive (390 px) en 15 pantallas con React y TanStack Query.",
+          "Entregué 10 tickets aceptados por QA y Product Owner en 16 Pull Requests (<400 líneas) aplicando TDD validado por mutaciones, CI con GitHub Actions y evidencia reproducible en Playwright."
+        ],
+        "tags": ["React", "TypeScript", "TanStack Query", "Node.js", "Express", "Drizzle ORM", "Zod", "PostgreSQL", "BullMQ", "Playwright"]
+      },
+      {
+        "id": "ngicode",
+        "empresa": "NgiCode (Proyecto propio independiente)",
+        "puesto": "Desarrollador Full Stack",
+        "periodo": "abr 2026 – oct 2026 (desarrollo activo)",
+        "ubicacion": "Remoto",
+        "actual": false,
+        "url": "https://caja.ngicode.com",
+        "resumen": "Arquitectura, desarrollo integral y puesta en validación piloto de NgiCaja, plataforma SaaS de punto de venta para web, PWA y Android.",
+        "resumenMetrica": "109 endpoints · 979 tests · PWA + Android",
+        "metrics": [
+          { "value": "109", "label": "endpoints / 26 módulos" },
+          { "value": "979", "label": "tests automatizados" },
+          { "value": "5,000", "label": "SKUs por Excel/CSV" },
+          { "value": "5–7 min", "label": "deploy CI/CD OCI" }
+        ],
+        "logros": [
+          "Diseñé y construí de punta a punta NgiCaja (caja.ngicode.com), plataforma de punto de venta disponible en web, PWA y Android mediante beta cerrada, actualmente en validación piloto acompañada.",
+          "Construí el frontend modular con React 18, Vite, TypeScript y Tailwind CSS, integrando operación Offline-First con IndexedDB (Dexie) y sincronización multi-caja en tiempo real vía Socket.io.",
+          "Desarrollé 109 endpoints en 26 módulos con NestJS, Prisma, PostgreSQL y Redis, con JWT (httpOnly), RBAC (4 roles) y aislamiento multi-tenant.",
+          "Implementé cobro transaccional ACID con llaves de idempotencia, importación masiva de hasta 5,000 productos por Excel/CSV y suscripciones con Stripe.",
+          "Automaticé 979 tests (Vitest + Jest + Supertest + Cypress) y CI/CD con Docker, GHCR y Traefik en Oracle Cloud (Linux) con despliegues en 5–7 minutos."
+        ],
+        "tags": ["React 18", "TypeScript", "NestJS", "Prisma", "PostgreSQL", "Redis", "IndexedDB", "Stripe", "Docker"]
+      },
+      {
+        "id": "digyto",
+        "empresa": "Digyto Solutions (Estadía profesional)",
+        "puesto": "Desarrollador Full Stack / Backend",
+        "periodo": "ene 2026 – may 2026",
+        "ubicacion": "Remoto",
+        "actual": false,
+        "resumen": "Evolución de plataforma SaaS en Angular, microservicios NestJS y servicios .NET 8 / EF Core: facturación multimoneda, cumplimiento fiscal SAT y entregas bajo Scrum.",
+        "resumenMetrica": "Stripe Billing · CFDI 4.0 · 49 commits",
+        "metrics": [
+          { "value": "49", "label": "commits en producción" },
+          { "value": "6 pasos", "label": "onboarding + QR" },
+          { "value": "CFDI 4.0", "label": "cumplimiento SAT" }
+        ],
+        "logros": [
+          "Refactoricé permisos RBAC, onboarding de 6 pasos y conexiones QR en Angular + microservicios NestJS/Sequelize; creé un Page Builder con exportación HTML y Lazy Loading.",
+          "Desarrollé el motor de suscripciones multimoneda con Stripe Billing, validación de webhooks y control de límites por plan sobre PostgreSQL.",
+          "Implementé validaciones de cumplimiento fiscal (SAT CFDI 4.0 / e.Firma) y auditoría inmutable de pólizas contables, evitando sincronizaciones innecesarias en el servidor.",
+          "Colaboré en un equipo ágil bajo Scrum (Git, Pull Requests y revisión de código), entregando 49 commits en producción a través de módulos frontend y backend."
+        ],
+        "tags": ["Angular", "TypeScript", "NestJS", "Sequelize", "PostgreSQL", "Stripe Billing", "SAT CFDI 4.0", "Scrum"]
+      },
+      {
+        "id": "uttecam",
+        "empresa": "UTTECAM (Proyecto institucional)",
+        "puesto": "Desarrollador Full Stack / Backend",
+        "periodo": "ago 2025 – dic 2025",
+        "ubicacion": "Tecamachalco, Puebla",
+        "actual": false,
+        "resumen": "Modernización del portal institucional mediante API REST segura y dashboard administrativo en producción con auditoría automatizada.",
+        "resumenMetrica": "OWASP Top 10 · Días → 30 min",
+        "metrics": [
+          { "value": "7", "label": "secciones en producción" },
+          { "value": "Días → 30m", "label": "actualización de contenido" },
+          { "value": "OWASP", "label": "controles Top 10" }
+        ],
+        "logros": [
+          "Construí y desplegué la API REST (TypeScript, Express, Sequelize, MySQL) y el Dashboard administrativo (React, Vite, Tailwind) para 7 secciones en producción.",
+          "Implementé seguridad OWASP Top 10 (Helmet, Rate-Limiting, JWT y logs rotativos con Winston), reduciendo la actualización de contenido de días a ~30 minutos.",
+          "Automaticé scripts de despliegue por FTP, seeds de producción y suites de diagnóstico/auditoría en vivo con Jest y Supertest sobre Linux/cPanel."
+        ],
+        "tags": ["TypeScript", "Express", "Sequelize", "MySQL", "React", "OWASP", "Jest", "Supertest"]
+      }
+    ],
+    "proyectos": [
+      {
+        "id": "ngicaja",
+        "nombre": "NgiCaja",
+        "subtitulo": "SaaS de Punto de Venta · Arquitectura Offline-First Multi-Caja",
+        "descripcion": "Plataforma SaaS de punto de venta disponible en web, PWA y Android mediante beta cerrada y actualmente en validación piloto acompañada. Combina operación Offline-First con IndexedDB (Dexie), reconciliación de inventario en tiempo real, cobro transaccional idempotente, suscripciones con Stripe y 979 pruebas automatizadas.",
+        "contexto": "Los pequeños y medianos comercios necesitan cobrar sin interrupciones incluso cuando falla internet, sin perder consistencia de inventario entre múltiples cajas ni sacrificar trazabilidad financiera. NgiCaja resuelve este reto aislando el estado local por negocio y sincronizando de forma transaccional al reconectar.",
+        "tipo": "saas",
+        "filtros": ["saas", "backend", "offline"],
+        "destacado": true,
+        "visualVariant": "screenshot",
+        "imagen": "projects/ngicaja.webp",
+        "imagenCaption": "Landing publicada y consola POS en validación piloto — caja.ngicode.com",
+        "demo": "https://caja.ngicode.com",
+        "metrics": [
+          { "value": "109", "label": "Endpoints REST (26 módulos)" },
+          { "value": "979", "label": "Pruebas automatizadas" },
+          { "value": "5,000", "label": "Productos por Excel/CSV" },
+          { "value": "5–7 min", "label": "Deploy CI/CD en OCI" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Motor Offline-First & PWA",
+            "icon": "fa-solid fa-wifi",
+            "detail": "Base de datos local aislada por negocio en IndexedDB (Dexie) + cola FIFO offline y empaquetado Android con Capacitor."
+          },
+          {
+            "layer": "Sincronización Multi-Caja",
+            "icon": "fa-solid fa-arrows-rotate",
+            "detail": "Reconciliación de inventario en tiempo real con Socket.io, Redis y control transaccional de turnos de caja."
+          },
+          {
+            "layer": "Backend Multi-Tenant ACID",
+            "icon": "fa-solid fa-server",
+            "detail": "NestJS + Prisma + PostgreSQL con 109 endpoints, JWT httpOnly, RBAC de 4 roles, llaves de idempotencia y Stripe."
+          },
+          {
+            "layer": "Seguridad, Respaldos & CI/CD",
+            "icon": "fa-solid fa-shield-halved",
+            "detail": "Respaldos automatizados cifrados con AES-256-GCM, 979 tests (Vitest, Jest, Supertest, Cypress) y deploy con Docker + GHCR + Traefik."
+          }
+        ],
+        "aspectosClave": [
+          "Aislamiento multi-tenant tanto en servidor (PostgreSQL/Prisma) como en almacenamiento local IndexedDB por negocio.",
+          "Cobro transaccional ACID protegido con llaves de idempotencia para evitar duplicidad de tickets al reconectar.",
+          "Importación masiva optimizada de hasta 5,000 productos desde Excel/CSV con validación estructural.",
+          "Pipeline CI/CD reproducible en Oracle Cloud (Linux) con Docker, GitHub Container Registry y Traefik en 5–7 min."
+        ],
+        "tags": ["React 18", "Vite", "TypeScript", "IndexedDB", "Capacitor", "NestJS", "Prisma", "PostgreSQL", "Redis", "Stripe", "Cypress", "Docker"]
+      },
+      {
+        "id": "realtime-logs",
+        "nombre": "Realtime Log Analytics",
+        "subtitulo": "Ingesta y Monitoreo en Tiempo Real en Go",
+        "descripcion": "Servicio autocontenido de ingesta y streaming de logs en tiempo real con panel web integrado para monitorear servicios propios. Construido en Go aprovechando concurrencia nativa (goroutines + channels con backpressure), WebSockets y PostgreSQL.",
+        "contexto": "Para observar servicios propios sin desplegar stacks pesados de telemetría, diseñé un servicio ligero en Go capaz de absorber ráfagas de miles de eventos por segundo con backpressure controlado, persistencia en PostgreSQL y visualización inmediata por WebSockets.",
+        "tipo": "repositorio",
+        "filtros": ["backend", "oss"],
+        "visualVariant": "telemetry-go",
+        "repositorio": "https://github.com/lisandro-flores/realtime-logs",
+        "metrics": [
+          { "value": "19,037", "label": "req/s sostenidos" },
+          { "value": "31 ms", "label": "Latencia p99 (100 clientes)" },
+          { "value": "0%", "label": "Tasa de fallos" },
+          { "value": "~46 MiB", "label": "Consumo de RAM bajo carga" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Ingesta HTTP & Gin",
+            "icon": "fa-solid fa-gauge-high",
+            "detail": "API de ingesta optimizada en Go (Gin) diseñada para recepción concurrente de alta frecuencia sin bloqueos."
+          },
+          {
+            "layer": "Concurrencia & Backpressure",
+            "icon": "fa-solid fa-microchip",
+            "detail": "Worker pool con goroutines y buffered channels que regula picos de tráfico manteniendo ~46 MiB de memoria."
+          },
+          {
+            "layer": "Streaming WebSockets & UI",
+            "icon": "fa-solid fa-chart-line",
+            "detail": "Panel web embebido que transmite logs filtrables en vivo mediante WebSockets desde un binario autocontenido."
+          },
+          {
+            "layer": "Persistencia & Benchmark CLI",
+            "icon": "fa-solid fa-terminal",
+            "detail": "Almacenamiento en memoria o PostgreSQL; benchmark local en store en memoria con CLI propia (100 clientes, 19,037 req/s, 0 fallos)."
+          }
+        ],
+        "aspectosClave": [
+          "Benchmark real reproducido con herramienta CLI propia y workers concurrentes: 19,037 req/s y p99 de 31 ms.",
+          "Huella mínima de memoria (~46 MiB bajo estrés) gracias a gestión explícita de canales y buffers en Go.",
+          "Panel web integrado en el mismo servicio autocontenido para monitoreo en vivo sin dependencias externas complejas.",
+          "Empaquetado listo para despliegue con Docker y persistencia estructurada en PostgreSQL."
+        ],
+        "tags": ["Go", "Gin", "WebSockets", "PostgreSQL", "Goroutines", "Channels", "Docker"]
+      },
+      {
+        "id": "petalos-mary",
+        "nombre": "Pétalos Mary",
+        "subtitulo": "Catálogo Web Comercial y Motor Editorial PDF",
+        "descripcion": "Catálogo web comercial en producción construido con Astro 5, React 19, Tailwind CSS y Keystatic CMS (Git-based). Incluye un pipeline automatizado en Node.js (PDFKit, Sharp y QRCode) que maqueta en prebuild un catálogo editorial de 20 páginas con 120 productos optimizados en WebP.",
+        "contexto": "Un negocio floral necesitaba mantener sincronizados su catálogo web móvil y su catálogo PDF descargable sin rehacer diseños manualmente cada vez que cambian precios o arreglos. Construí una sola fuente de verdad en Git que compila ambos canales automáticamente.",
+        "tipo": "produccion",
+        "filtros": ["saas"],
+        "visualVariant": "screenshot",
+        "imagen": "projects/petalos-mary.webp",
+        "imagenCaption": "Sitio comercial en producción — petalosmary.ngicode.com",
+        "demo": "https://petalosmary.ngicode.com",
+        "metrics": [
+          { "value": "20 págs", "label": "Catálogo editorial PDF" },
+          { "value": "120", "label": "Productos optimizados WebP" },
+          { "value": "Git CMS", "label": "Edición con Keystatic" },
+          { "value": "E2E", "label": "Validado con Playwright" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Frontend Astro 5 + React 19",
+            "icon": "fa-solid fa-rocket",
+            "detail": "Arquitectura de islas de alto rendimiento con hidratación selectiva, Tailwind CSS y flujo directo a WhatsApp."
+          },
+          {
+            "layer": "Keystatic CMS (Git-based)",
+            "icon": "fa-solid fa-code-branch",
+            "detail": "Gestión estructurada de productos y colecciones directamente versionada en Git sin costos de base de datos."
+          },
+          {
+            "layer": "Pipeline Editorial en Prebuild",
+            "icon": "fa-solid fa-gears",
+            "detail": "Script Node.js con PDFKit, Sharp y QRCode que genera un catálogo imprimible de 20 páginas con QR por sección."
+          },
+          {
+            "layer": "Optimización & Pruebas E2E",
+            "icon": "fa-solid fa-flask-vial",
+            "detail": "Conversión masiva de 120 imágenes a WebP y validación automatizada de flujos críticos con Playwright."
+          }
+        ],
+        "aspectosClave": [
+          "Generación 100% automatizada de catálogo PDF editorial en etapa de prebuild a partir del mismo contenido web.",
+          "Optimización de catálogo visual de 120 productos en WebP con Sharp para carga instantánea en redes móviles.",
+          "Integración de códigos QR dinámicos dentro del PDF para llevar clientes del catálogo impreso a cotización en WhatsApp.",
+          "Cobertura E2E con Playwright para asegurar disponibilidad del catálogo y enlaces comerciales en cada despliegue."
+        ],
+        "tags": ["Astro 5", "React 19", "TypeScript", "Tailwind CSS", "Keystatic CMS", "PDFKit", "Sharp", "Playwright"]
+      },
+      {
+        "id": "motospeed",
+        "nombre": "MotoSpeed",
+        "subtitulo": "PWA Offline-First de Telemetría GPS",
+        "descripcion": "Aplicación web progresiva (PWA) y Android (Capacitor) para registro de viajes sin conexión a internet. Implementa filtro de Kalman y suavizado exponencial (EMA) para estabilizar lecturas GPS, procesamiento en Web Workers, persistencia local con IndexedDB (Dexie.js) y Wake Lock API.",
+        "contexto": "Las lecturas GPS en carretera presentan ruido, saltos de velocidad y pérdida de cobertura celular. MotoSpeed procesa la señal en tiempo real fuera del hilo principal y opera 100% sin conexión con interfaz HUD de alto contraste.",
+        "tipo": "repositorio",
+        "filtros": ["offline", "oss"],
+        "visualVariant": "screenshot",
+        "imagen": "projects/motospeed.webp",
+        "imagenCaption": "Interfaz HUD de telemetría en modo pantalla completa",
+        "demo": "https://velocimetro-blond.vercel.app",
+        "repositorio": "https://github.com/lisandro-flores/velocimetro",
+        "metrics": [
+          { "value": "100%", "label": "Operación Offline-First" },
+          { "value": "Kalman", "label": "Filtrado + suavizado EMA" },
+          { "value": "Workers", "label": "Cálculo fuera del UI thread" },
+          { "value": "PWA+APK", "label": "Web + Android (Capacitor)" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Procesamiento de Señal GPS",
+            "icon": "fa-solid fa-microchip",
+            "detail": "Filtro de Kalman combinado con suavizado exponencial (EMA) para reducir jitter y estabilizar velocidad/telemetría."
+          },
+          {
+            "layer": "Concurrencia con Web Workers",
+            "icon": "fa-solid fa-bolt-lightning",
+            "detail": "Cálculos matemáticos y agregación de métricas en segundo plano para mantener una interfaz HUD fluida."
+          },
+          {
+            "layer": "Persistencia Offline & HUD",
+            "icon": "fa-solid fa-hard-drive",
+            "detail": "Historial de viajes en IndexedDB (Dexie.js), Service Worker y Screen Wake Lock API para evitar bloqueo de pantalla."
+          },
+          {
+            "layer": "Empaquetado Móvil & Tests",
+            "icon": "fa-solid fa-mobile-screen",
+            "detail": "Compilación híbrida a Android vía Capacitor y pruebas unitarias de filtros y telemetría con Vitest."
+          }
+        ],
+        "aspectosClave": [
+          "Estabilización matemática de lecturas GPS ruidosas mediante filtro de Kalman y media móvil exponencial (EMA).",
+          "Ejecución desacoplada en Web Workers para preservar fluidez visual durante recorridos largos.",
+          "Integración de Wake Lock API y modo pantalla completa HUD pensado para lectura rápida en ruta.",
+          "Historial persistente 100% local en IndexedDB sin necesidad de cuenta ni conectividad móvil."
+        ],
+        "tags": ["TypeScript", "Vite", "PWA", "IndexedDB", "Web Workers", "Capacitor", "Wake Lock API", "Vitest"]
+      },
+      {
+        "id": "dev-job-hub",
+        "nombre": "dev-job-hub",
+        "subtitulo": "Local-First Job Search & Tracking Pipeline",
+        "descripcion": "Toolkit open-source de tooling para desarrolladores: motores de búsqueda multi-fuente (Get on Board, Hireline, LinkedIn, Freehire) con APIs nativas (Zero Dependencies), análisis de demanda técnica, CI con GitHub Actions, Centro de Mando offline y PWA móvil de estudio.",
+        "contexto": "Buscar vacantes relevantes y analizar qué tecnologías pide realmente el mercado suele fragmentarse entre múltiples portales y hojas manuales. Creé un pipeline Local-First sin dependencias externas pesadas que automatiza recolección, análisis y seguimiento.",
+        "tipo": "repositorio",
+        "filtros": ["offline", "oss"],
+        "visualVariant": "pipeline-cli",
+        "repositorio": "https://github.com/lisandro-flores/dev-job-hub",
+        "metrics": [
+          { "value": "4", "label": "Fuentes de vacantes" },
+          { "value": "0 deps", "label": "APIs nativas en core" },
+          { "value": "Local", "label": "Centro de Mando offline" },
+          { "value": "CI/CD", "label": "Automatizado en Actions" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Agregador Multi-Fuente Zero-Dep",
+            "icon": "fa-solid fa-network-wired",
+            "detail": "Conectores con APIs nativas para Get on Board, Hireline, LinkedIn y Freehire sin dependencias de runtime."
+          },
+          {
+            "layer": "Analítica de Demanda Técnica",
+            "icon": "fa-solid fa-chart-line",
+            "detail": "Procesamiento en Node.js y Python para extraer frecuencias de tecnologías, roles y tendencias del mercado."
+          },
+          {
+            "layer": "Centro de Mando & PWA de Estudio",
+            "icon": "fa-solid fa-laptop-code",
+            "detail": "Tablero Local-First para seguimiento de postulaciones y PWA móvil para repaso técnico sin conexión."
+          },
+          {
+            "layer": "Automatización GitHub Actions",
+            "icon": "fa-solid fa-gears",
+            "detail": "Flujos programados en CI que ejecutan el pipeline, validan integridad de datos y publican artefactos."
+          }
+        ],
+        "aspectosClave": [
+          "Diseño Zero Dependencies en los conectores principales usando APIs estándar para máxima portabilidad y mantenibilidad.",
+          "Unificación de 4 fuentes de empleo técnico en un formato normalizado para filtrado y análisis.",
+          "Enfoque Local-First: todos los datos, seguimiento y PWA móvil de estudio funcionan sin depender de backends externos.",
+          "Automatización continua con GitHub Actions orientada a productividad de desarrolladores."
+        ],
+        "tags": ["TypeScript", "Node.js", "Python", "Zero-Dep", "Local-First", "GitHub Actions", "PWA", "Open Source"]
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "frontend",
+        "categoria": "Frontend & Móvil",
+        "shortLabel": "Frontend",
+        "subtitulo": "Interfaces modulares, PWA Offline-First y apps híbridas",
+        "items": ["TypeScript", "JavaScript", "React", "Angular", "Astro", "Next.js", "Vite", "Tailwind CSS", "TanStack Query (React Query)", "IndexedDB (Dexie)", "Capacitor", "HTML / CSS"]
+      },
+      {
+        "id": "backend",
+        "categoria": "Backend & Tiempo Real",
+        "shortLabel": "Backend",
+        "subtitulo": "APIs REST seguras, microservicios, WebSockets y concurrencia",
+        "items": ["Node.js", "NestJS", "Express", "Java 17", "Spring Boot", "Go", "REST APIs", "Zod", "BullMQ", "WebSockets (Socket.io)", "Webhooks", "JWT", "RBAC"]
+      },
+      {
+        "id": "databases",
+        "categoria": "Bases de Datos & ORMs",
+        "shortLabel": "Bases de Datos",
+        "subtitulo": "Modelado relacional, transacciones ACID y caché en memoria",
+        "items": ["PostgreSQL", "Supabase", "Redis", "MySQL", "SQL", "Prisma ORM", "Drizzle ORM", "Sequelize", "Spring Data JPA", "MongoDB"]
+      },
+      {
+        "id": "infrastructure",
+        "categoria": "Infraestructura & Calidad",
+        "shortLabel": "Infra & QA",
+        "subtitulo": "Testing E2E/integración, observabilidad y despliegue en contenedores",
+        "items": ["Docker", "Linux", "Oracle Cloud (OCI)", "Traefik", "Sentry", "Prometheus / Grafana", "Git / GitHub", "CI/CD", "Jest", "Vitest", "Supertest", "Cypress", "Playwright", "Scrum"]
+      }
+    ],
+    "formacion": [
+      {
+        "titulo": "Ingeniería en Desarrollo y Gestión de Software",
+        "institucion": "UTTECAM",
+        "periodo": "sep 2024 – may 2026",
+        "detalle": "Toma de protesta profesional (jun 2026) · Título en trámite",
+        "promedio": "9.45",
+        "destacado": true
+      },
+      {
+        "titulo": "TSU en Desarrollo de Software Multiplataforma",
+        "institucion": "UTTECAM",
+        "periodo": "sep 2022 – sep 2024",
+        "detalle": "Titulado · Desarrollo web, móvil y arquitectura de software"
+      }
+    ],
+    "idiomas": [
+      {
+        "idioma": "Español",
+        "nivel": "Nativo",
+        "porcentaje": 100
+      },
+      {
+        "idioma": "Inglés",
+        "nivel": "Lectura y documentación técnica",
+        "porcentaje": 65
+      }
+    ],
+    "ui": {
+      "metaTitle": "Portafolio | Lisandro Flores Ortega — Full Stack Engineer",
+      "metaDescription": "Portafolio de Lisandro Flores Ortega – Full Stack Engineer especializado en React, Angular, Node.js, NestJS, TypeScript y Go.",
+      "skipToContent": "Saltar al contenido",
+      "navAriaLabel": "Navegación principal",
+      "nav": {
+        "sobre-mi": "Sobre Mí",
+        "experiencia": "Experiencia",
+        "proyectos": "Proyectos",
+        "skills": "Stack",
+        "formacion": "Formación",
+        "contacto": "Contacto"
+      },
+      "themeToLight": "Cambiar a tema claro",
+      "themeToDark": "Cambiar a tema oscuro",
+      "themeDarkTitle": "Tema: oscuro",
+      "themeLightTitle": "Tema: claro",
+      "langGroupAria": "Seleccionar idioma",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
+      "commandTriggerLabel": "Comandos",
+      "commandTriggerAria": "Abrir paleta de comandos (Ctrl+K o ⌘K)",
+      "heroActions": {
+        "projects": "Ver proyectos",
+        "cv": "Ver CV (PDF)",
+        "contact": "Contactarme",
+        "emailAria": "Correo electrónico",
+        "photoAlt": "Foto profesional de Lisandro Flores Ortega"
+      },
+      "sections": {
+        "about": {
+          "eyebrow": "01 // MANIFIESTO",
+          "title": "Ingeniería pensada para",
+          "accent": "producción"
+        },
+        "experience": {
+          "eyebrow": "02 // TRAYECTORIA",
+          "title": "Experiencia en",
+          "accent": "operación",
+          "subtitle": "Roles en producción y productos propios con impacto medible en arquitectura, seguridad y entrega continua."
+        },
+        "expandAll": "Expandir todo",
+        "collapseAll": "Contraer todo",
+        "currentRole": "Actual",
+        "visitPlatform": "Visitar plataforma",
+        "projects": {
+          "eyebrow": "03 // PROYECTOS",
+          "title": "Sistemas y productos",
+          "accent": "destacados",
+          "subtitle": "Filtra por área o abre cualquier caso de estudio para explorar arquitectura, decisiones técnicas y métricas reales."
+        },
+        "skills": {
+          "eyebrow": "04 // STACK TÉCNICO",
+          "title": "Herramientas",
+          "accent": "aplicadas",
+          "subtitle": "Haz clic en cualquier tecnología para inspeccionar en qué proyectos y roles ha sido aplicada."
+        },
+        "skillsAllTab": "Todas",
+        "skillsTechCountUnit": "ítems",
+        "marqueeAria": "Tecnologías principales del stack",
+        "skillsHint": "TIP // Haz clic en cualquier chip de tecnología para ver su evidencia en proyectos y experiencia",
+        "education": {
+          "eyebrow": "05 // FORMACIÓN",
+          "title": "Base académica e",
+          "accent": "idiomas"
+        },
+        "languagesTitle": "Idiomas",
+        "gpaLabel": "Promedio",
+        "honorsLabel": "Promedio 9.45",
+        "contact": {
+          "eyebrow": "06 // CONTACTO",
+          "title": "Hablemos de tu próximo",
+          "accent": "proyecto"
+        }
+      },
+      "projects": {
+        "filtersAriaLabel": "Filtrar proyectos por categoría",
+        "filters": {
+          "all": "Todos",
+          "saas": "SaaS & Prod",
+          "backend": "Backend",
+          "offline": "Offline / PWA",
+          "oss": "Open Source"
+        },
+        "badges": {
+          "saas": "Producto SaaS",
+          "produccion": "En Producción",
+          "repositorio": "Código Abierto",
+          "featured": "Proyecto Principal"
+        },
+        "viewDetails": "Arquitectura y métricas",
+        "viewDemo": "Ver Demo",
+        "viewRepo": "Repositorio",
+        "curtainInspect": "Explorar arquitectura",
+        "previewAriaPrefix": "Ver arquitectura y detalles de",
+        "screenshotAltPrefix": "Captura de pantalla de",
+        "emptyMessage": "No hay proyectos en esta categoría.",
+        "resetFilter": "Ver todos los proyectos",
+        "modal": {
+          "closeAria": "Cerrar detalle del proyecto",
+          "copyLink": "Copiar enlace",
+          "linkCopied": "¡Enlace copiado!",
+          "metricsHeading": "Métricas clave",
+          "overviewHeading": "Contexto y solución",
+          "architectureHeading": "Arquitectura técnica",
+          "highlightsHeading": "Decisiones y logros clave",
+          "stackHeading": "Stack completo",
+          "previousProject": "Anterior",
+          "nextProject": "Siguiente",
+          "ofSeparator": "de"
+        },
+        "visuals": {
+          "goLiveBadge": "GO // 0% FALLOS · 100 CLIENTES",
+          "goPipelineTitle": "Pipeline de concurrencia nativa",
+          "goThroughputLabel": "Throughput",
+          "goLatencyLabel": "Latencia p99",
+          "goErrorsLabel": "Fallos",
+          "goMemoryLabel": "RAM bajo carga",
+          "goNodes": ["HTTP / Gin", "Goroutines", "Channels", "WS + Postgres"],
+          "cliBadge": "LOCAL-FIRST · ZERO DEPS",
+          "cliPipelineTitle": "Pipeline multi-fuente automatizado",
+          "cliSourcesLabel": "Fuentes",
+          "cliDepsLabel": "Deps core",
+          "cliModeLabel": "Modo",
+          "cliNodes": ["4 Portales", "APIs Nativas", "Analítica", "Hub + PWA"]
+        }
+      },
+      "skillsEvidence": {
+        "panelAriaLabel": "Evidencia técnica en proyectos y experiencia",
+        "titlePrefix": "Evidencia aplicada:",
+        "projectsHeading": "Proyectos relacionados",
+        "experienceHeading": "Experiencia donde se aplicó",
+        "openCaseStudy": "Abrir caso",
+        "jumpToRole": "Ver en trayectoria",
+        "generalStackNote": "Herramienta parte de mi stack operativo general, aunque no está destacada como módulo principal en los 5 casos públicos de arriba.",
+        "closeAria": "Cerrar panel de evidencia",
+        "totalMatchesLabel": "referencias verificadas"
+      },
+      "commandPalette": {
+        "dialogLabel": "Paleta de comandos del portafolio",
+        "placeholder": "Buscar sección, proyecto o tecnología (ej. Go, NestJS, NgiCaja)...",
+        "emptyMessage": "Sin resultados para esa búsqueda.",
+        "closeAria": "Cerrar paleta de comandos",
+        "navHint": "navegar",
+        "selectHint": "ejecutar",
+        "escHint": "cerrar",
+        "groups": {
+          "navigation": "Secciones",
+          "projects": "Casos de Estudio",
+          "actions": "Acciones Rápidas"
+        },
+        "actions": {
+          "toggleThemeToLight": "Cambiar a tema claro",
+          "toggleThemeToDark": "Cambiar a tema oscuro",
+          "themeMetaLight": "Claro",
+          "themeMetaDark": "Oscuro",
+          "switchLang": "Switch language to English (EN)",
+          "copyEmail": "Copiar correo electrónico",
+          "viewCv": "Abrir CV descargable (PDF)",
+          "openGithub": "Abrir perfil de GitHub",
+          "openLinkedin": "Abrir perfil de LinkedIn"
+        }
+      },
+      "toast": {
+        "emailCopied": "Correo copiado al portapapeles",
+        "linkCopied": "Enlace del caso de estudio copiado"
+      },
+      "contact": {
+        "posterHeadingBefore": "¿Construimos software",
+        "posterHeadingAccent": "sólido",
+        "posterHeadingAfter": "juntos?",
+        "lead": "Abierto a posiciones Full Stack / Backend (remotas o híbridas), proyectos SaaS y colaboraciones de ingeniería.",
+        "copyEmailAria": "Copiar dirección de correo electrónico",
+        "copy": "Copiar",
+        "copied": "¡Copiado!",
+        "sendEmail": "Envíame un Email",
+        "downloadCv": "Ver CV (PDF)"
+      },
+      "footer": {
+        "taglineBefore": "Diseñado para operar en",
+        "taglineAccent": "producción.",
+        "navAriaLabel": "Navegación del pie de página",
+        "rights": "Todos los derechos reservados.",
+        "backToTop": "Arriba",
+        "emailAria": "Correo electrónico",
+        "commandHint": "Abrir Command Deck"
+      }
     }
-  ],
-  "proyectos": [
-    {
-      "titulo": "NgiCaja — SaaS de Punto de Venta",
-      "descripcion": "Aplicación SaaS para punto de venta disponible en web, PWA y Android mediante una beta cerrada y actualmente en validación piloto acompañada. Incluye arquitectura Offline-First con IndexedDB (Dexie), sincronización en tiempo real por WebSockets, cobro transaccional con idempotencia, integración con Stripe y 979 pruebas automatizadas.",
-      "tipo": "demo",
-      "demo": "https://caja.ngicode.com",
-      "tags": ["React 18", "Vite", "TypeScript", "IndexedDB", "NestJS", "PostgreSQL", "Redis", "Cypress"]
+  },
+  "en": {
+    "personal": {
+      "nombre": "Lisandro Flores Ortega",
+      "nombreCorto": "Lisandro Flores",
+      "rol": "Full Stack Engineer",
+      "titulo": "Full Stack Engineer · React · Angular · Node.js · NestJS · TypeScript · Go",
+      "fotoPerfil": "foto-perfil.jpg",
+      "email": "lisandroflores23027@gmail.com",
+      "ubicacion": "Puebla, Mexico",
+      "disponibilidad": "Open to remote and hybrid opportunities",
+      "disponibilidadCorta": "Available · Remote / Hybrid",
+      "hudRoleTag": "SWE // B.ENG",
+      "hudZoneTag": "MX // UTC-6",
+      "cvPdf": "CV_LisandroFlores.pdf"
     },
-    {
-      "titulo": "Plataforma Empresarial — Digyto Solutions",
-      "descripcion": "Colaboré en un equipo Scrum sobre plataformas SaaS en producción: refactoricé RBAC, onboarding de 6 pasos y conexiones QR en Angular + NestJS/Sequelize, creé un Page Builder con Lazy Loading y desarrollé el motor de facturación multimoneda con Stripe Billing, guardas SAT (CFDI 4.0) y auditoría inmutable sobre PostgreSQL.",
-      "tipo": "experiencia",
-      "tags": ["Angular", "TypeScript", "NestJS", "Sequelize", "PostgreSQL", "Stripe", "Scrum"]
+    "redes": {
+      "linkedin": "https://www.linkedin.com/in/lisandro-flores/",
+      "github": "https://github.com/lisandro-flores"
     },
-    {
-      "titulo": "CMS Institucional — UTTECAM",
-      "descripcion": "Diseñé y desplegué en producción la API REST (TypeScript, Express, Sequelize ORM, MySQL) y el Dashboard administrativo (React, Vite, Tailwind) para 7 secciones institucionales con seguridad OWASP Top 10 (Helmet, Rate-Limiting, JWT y Winston), reduciendo actualizaciones de contenido de días a ~30 minutos.",
-      "tipo": "institucional",
-      "tags": ["TypeScript", "Express", "Sequelize", "MySQL", "React", "OWASP", "Jest"]
+    "hero": {
+      "eyebrow": "PORTFOLIO // FULL STACK & SYSTEMS",
+      "greeting": "Hi, I'm Lisandro Flores",
+      "headlineLead": "Lisandro Flores",
+      "headlineAccent": "Full Stack Engineer.",
+      "summary": "I build SaaS platforms, Offline-First interfaces, and high-throughput APIs engineered for reliable production operations.",
+      "coreStack": ["TypeScript", "React", "Angular", "NestJS", "PostgreSQL", "Go", "Docker"],
+      "coreStackAria": "Core tech stack",
+      "portraitBadge": "LIVE",
+      "timeZoneLabel": "CST",
+      "metricsAria": "Highlighted engineering metrics",
+      "metrics": [
+        {
+          "id": "go-benchmark",
+          "value": "19,037",
+          "unit": "req/s",
+          "label": "Go Benchmark · 0% errors",
+          "detail": "Load CLI (100 clients): 31 ms p99 & ~46 MiB RAM"
+        },
+        {
+          "id": "automated-tests",
+          "value": "979",
+          "unit": "tests",
+          "label": "Automated Tests",
+          "detail": "Vitest, Jest, Supertest & Cypress in CI/CD"
+        },
+        {
+          "id": "ngicaja-apis",
+          "value": "109",
+          "unit": "APIs",
+          "label": "Endpoints in NgiCaja",
+          "detail": "26 multi-tenant ACID NestJS modules"
+        },
+        {
+          "id": "engineering-gpa",
+          "value": "9.45",
+          "unit": "/ 10",
+          "label": "Engineering GPA",
+          "detail": "B.Eng. Software Development & Management"
+        }
+      ]
     },
-    {
-      "titulo": "Realtime Log Analytics — Ingesta y Monitoreo en Tiempo Real",
-      "descripcion": "Servicio autocontenido de ingesta y streaming de logs en tiempo real con Go (Gin), goroutines, channels con backpressure, WebSockets y PostgreSQL. Alcanza 19,037 req/s con 0% de fallos, latencia p99 de 31 ms con 100 clientes concurrentes y un consumo de ~46 MiB de RAM.",
-      "repositorio": "https://github.com/lisandro-flores/realtime-logs",
-      "tipo": "repositorio",
-      "tags": ["Go", "Gin", "WebSockets", "PostgreSQL", "Concurrencia", "Docker"]
+    "sobreMi": {
+      "manifesto": {
+        "antes": "Modular code,",
+        "destacado1": "Offline-First",
+        "medio": "architecture, and APIs built to ship without",
+        "destacado2": "friction",
+        "despues": "in production."
+      },
+      "parrafos": [
+        "Full Stack Developer and Software Engineering graduate with hands-on experience across the full product lifecycle: from SQL database modeling and secure REST APIs (NestJS, Express, PostgreSQL, Go) to responsive web and mobile interfaces built with React, Angular, TypeScript, and Tailwind CSS.",
+        "I have shipped SaaS platforms and institutional systems into live and guided pilot environments, integrating Stripe billing, Offline-First IndexedDB sync, OWASP Top 10 security controls, comprehensive automated test suites, and continuous Docker/Linux deployments."
+      ],
+      "pillars": [
+        {
+          "code": "01 // FRONTEND & OFFLINE-FIRST",
+          "icon": "fa-solid fa-laptop-code",
+          "title": "Fast, resilient interfaces",
+          "description": "Installable web, PWA, and mobile apps engineered to keep working offline using local IndexedDB sync, Web Workers, and refined micro-interactions.",
+          "stack": ["React 18 / 19", "Angular", "Astro", "TypeScript", "IndexedDB", "Capacitor"]
+        },
+        {
+          "code": "02 // BACKEND, BILLING & CONCURRENCY",
+          "icon": "fa-solid fa-server",
+          "title": "Modular APIs & high throughput",
+          "description": "Multi-tenant architectures featuring ACID transactions, idempotency keys, real-time WebSockets, Stripe subscription engines, and concurrent Go services.",
+          "stack": ["NestJS", "Node.js", "Go · Gin", "PostgreSQL", "Redis", "Stripe"]
+        },
+        {
+          "code": "03 // QUALITY, SECURITY & DEVOPS",
+          "icon": "fa-solid fa-shield-halved",
+          "title": "E2E testing & continuous delivery",
+          "description": "End-to-end automated testing culture, OWASP Top 10 hardening, encrypted backups, and reproducible CI/CD pipelines on Linux containers.",
+          "stack": ["Vitest", "Jest", "Cypress", "Playwright", "Docker", "Traefik · OCI"]
+        }
+      ]
     },
-    {
-      "titulo": "Pétalos Mary — Catálogo Web y Motor Editorial PDF",
-      "descripcion": "Catálogo web comercial en producción construido con Astro 5, React 19, Tailwind CSS y Keystatic CMS (Git-based). Incluye un pipeline automatizado en Node.js (PDFKit, Sharp y QRCode) que maqueta en prebuild un catálogo editorial de 20 páginas con 120 productos optimizados en WebP.",
-      "tipo": "demo",
-      "demo": "https://petalosmary.ngicode.com",
-      "tags": ["Astro 5", "React 19", "TypeScript", "Keystatic CMS", "PDFKit", "Sharp", "Playwright"]
-    },
-    {
-      "titulo": "MotoSpeed — PWA Offline-First de Telemetría GPS",
-      "descripcion": "Aplicación web progresiva (PWA) y Android (Capacitor) para registro de viajes sin conexión a internet. Implementa filtro de Kalman y suavizado exponencial (EMA) para estabilizar lecturas GPS, procesamiento en Web Workers, persistencia local con IndexedDB (Dexie.js) y Wake Lock API.",
-      "repositorio": "https://github.com/lisandro-flores/velocimetro",
-      "tipo": "repositorio",
-      "tags": ["TypeScript", "Vite", "PWA", "IndexedDB", "Web Workers", "Capacitor", "Vitest"]
-    },
-    {
-      "titulo": "dev-job-hub — Local-First Job Search & Tracking Pipeline",
-      "descripcion": "Toolkit open-source de tooling para desarrolladores: motores de búsqueda multi-fuente (Get on Board, Hireline, LinkedIn, Freehire) con APIs nativas (Zero Dependencies), análisis de demanda técnica, CI con GitHub Actions, Centro de Mando offline y PWA móvil de estudio.",
-      "repositorio": "https://github.com/lisandro-flores/dev-job-hub",
-      "tipo": "repositorio",
-      "tags": ["TypeScript", "Node.js", "Python", "Local-First", "CI/CD", "PWA", "Open Source"]
+    "experiencia": [
+      {
+        "id": "proptech",
+        "empresa": "Multi-tenant SaaS Platform (PropTech)",
+        "puesto": "Full Stack Developer (Project Contract)",
+        "periodo": "Nov 2026 – Present",
+        "ubicacion": "Remote",
+        "actual": true,
+        "resumen": "Full-stack feature delivery and stabilization on a multi-tenant SaaS platform with React, TypeScript, Node.js/Express, Drizzle ORM, and PostgreSQL 16 (RLS) under TDD and small PRs.",
+        "resumenMetrica": "10 QA/PO tickets · 16 PRs · PostgreSQL RLS",
+        "metrics": [
+          { "value": "10", "label": "QA & PO tickets" },
+          { "value": "16 PRs", "label": "<400 lines green CI" },
+          { "value": "PG 16", "label": "RLS + atomic updates" }
+        ],
+        "logros": [
+          "Eliminated race conditions in booking state transitions via atomic conditional updates in PostgreSQL 16 (RLS-isolated), Node.js/Express, and Drizzle ORM, verified with deterministic row-lock integration tests.",
+          "Resolved 500 errors in ORM/enum filters, transactional email flows (BullMQ/SendGrid), and a cross-timezone calendar defect; implemented server-side pagination, shared client-server contracts (Zod + satisfies), and 390 px responsive fixes across 15 screens in React and TanStack Query.",
+          "Delivered 10 tickets accepted by QA and the Product Owner across 16 Pull Requests (<400 lines each) using mutation-validated TDD, GitHub Actions CI, and reproducible Playwright evidence."
+        ],
+        "tags": ["React", "TypeScript", "TanStack Query", "Node.js", "Express", "Drizzle ORM", "Zod", "PostgreSQL", "BullMQ", "Playwright"]
+      },
+      {
+        "id": "ngicode",
+        "empresa": "NgiCode (Independent Project)",
+        "puesto": "Full Stack Developer",
+        "periodo": "Apr 2026 – Oct 2026 (Active Development)",
+        "ubicacion": "Remote",
+        "actual": false,
+        "url": "https://caja.ngicode.com",
+        "resumen": "End-to-end architecture, engineering, and guided pilot launch of NgiCaja, an Offline-First POS SaaS platform for web, PWA, and Android.",
+        "resumenMetrica": "109 endpoints · 979 tests · PWA + Android",
+        "metrics": [
+          { "value": "109", "label": "endpoints / 26 modules" },
+          { "value": "979", "label": "automated tests" },
+          { "value": "5,000", "label": "SKUs via Excel/CSV" },
+          { "value": "5–7 min", "label": "OCI CI/CD deploy" }
+        ],
+        "logros": [
+          "Designed and built NgiCaja (caja.ngicode.com) end-to-end, a point-of-sale SaaS platform available on web, PWA, and Android closed beta, currently in guided pilot validation.",
+          "Built the modular frontend with React 18, Vite, TypeScript, and Tailwind CSS, integrating Offline-First operation via IndexedDB (Dexie) and real-time multi-register sync with Socket.io.",
+          "Developed 109 endpoints across 26 modules using NestJS, Prisma, PostgreSQL, and Redis, with httpOnly JWT auth, 4-role RBAC, and multi-tenant isolation.",
+          "Implemented ACID transactional checkout with idempotency keys, bulk Excel/CSV import for up to 5,000 products, and Stripe subscriptions.",
+          "Automated 979 tests (Vitest + Jest + Supertest + Cypress) and CI/CD pipelines with Docker, GHCR, and Traefik on Oracle Cloud (Linux) deploying in 5–7 minutes."
+        ],
+        "tags": ["React 18", "TypeScript", "NestJS", "Prisma", "PostgreSQL", "Redis", "IndexedDB", "Stripe", "Docker"]
+      },
+      {
+        "id": "digyto",
+        "empresa": "Digyto Solutions (Professional Internship)",
+        "puesto": "Full Stack / Backend Developer",
+        "periodo": "Jan 2026 – May 2026",
+        "ubicacion": "Remote",
+        "actual": false,
+        "resumen": "SaaS platform development across Angular, NestJS microservices, and .NET 8 / EF Core services: multi-currency Stripe billing, Mexican SAT tax compliance, and agile Scrum delivery.",
+        "resumenMetrica": "Stripe Billing · CFDI 4.0 · 49 commits",
+        "metrics": [
+          { "value": "49", "label": "production commits" },
+          { "value": "6-step", "label": "onboarding + QR" },
+          { "value": "CFDI 4.0", "label": "SAT compliance" }
+        ],
+        "logros": [
+          "Refactored RBAC permissions, a 6-step onboarding flow, and QR connections across Angular and NestJS/Sequelize microservices; built a Page Builder with HTML export and Lazy Loading.",
+          "Built the multi-currency subscription engine with Stripe Billing, webhook verification, and plan usage limit controls backed by PostgreSQL.",
+          "Implemented tax compliance validations (SAT CFDI 4.0 / e.Firma) and an immutable accounting ledger audit log, eliminating unnecessary server synchronizations.",
+          "Collaborated in an agile Scrum team (Git, Pull Requests, code reviews), delivering 49 production commits across frontend and backend modules."
+        ],
+        "tags": ["Angular", "TypeScript", "NestJS", "Sequelize", "PostgreSQL", "Stripe Billing", "SAT CFDI 4.0", "Scrum"]
+      },
+      {
+        "id": "uttecam",
+        "empresa": "UTTECAM (Institutional Project)",
+        "puesto": "Full Stack / Backend Developer",
+        "periodo": "Aug 2025 – Dec 2025",
+        "ubicacion": "Tecamachalco, Puebla",
+        "actual": false,
+        "resumen": "Institutional web modernization delivering a hardened REST API and production Admin Dashboard with automated live diagnostics.",
+        "resumenMetrica": "OWASP Top 10 · Days → 30 min",
+        "metrics": [
+          { "value": "7", "label": "live sections" },
+          { "value": "Days → 30m", "label": "content updates" },
+          { "value": "OWASP", "label": "Top 10 security" }
+        ],
+        "logros": [
+          "Built and deployed the REST API (TypeScript, Express, Sequelize, MySQL) and Admin Dashboard (React, Vite, Tailwind) powering 7 institutional sections in production.",
+          "Implemented OWASP Top 10 security controls (Helmet, Rate-Limiting, JWT, and rotating Winston logs), cutting content turnaround from days down to ~30 minutes.",
+          "Automated FTP deployment scripts, production seeds, and live diagnostic/audit suites using Jest and Supertest on Linux/cPanel."
+        ],
+        "tags": ["TypeScript", "Express", "Sequelize", "MySQL", "React", "OWASP", "Jest", "Supertest"]
+      }
+    ],
+    "proyectos": [
+      {
+        "id": "ngicaja",
+        "nombre": "NgiCaja",
+        "subtitulo": "Point-of-Sale SaaS · Offline-First Multi-Register Architecture",
+        "descripcion": "Point-of-sale SaaS platform available on web, PWA, and Android closed beta, currently in guided pilot validation. Features Offline-First IndexedDB (Dexie) storage, real-time inventory reconciliation over WebSockets, idempotent ACID checkout, Stripe billing, and 979 automated tests.",
+        "contexto": "Retail stores and workshops need uninterrupted checkout even when internet drops, without losing inventory consistency across registers or financial auditability. NgiCaja solves this by isolating local business state and reconciling transactions safely upon reconnect.",
+        "tipo": "saas",
+        "filtros": ["saas", "backend", "offline"],
+        "destacado": true,
+        "visualVariant": "screenshot",
+        "imagen": "projects/ngicaja.webp",
+        "imagenCaption": "Published SaaS landing & guided-pilot POS workspace — caja.ngicode.com",
+        "demo": "https://caja.ngicode.com",
+        "metrics": [
+          { "value": "109", "label": "REST Endpoints (26 modules)" },
+          { "value": "979", "label": "Automated Tests" },
+          { "value": "5,000", "label": "Products via Excel/CSV" },
+          { "value": "5–7 min", "label": "OCI CI/CD Deploy" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Offline-First Engine & PWA",
+            "icon": "fa-solid fa-wifi",
+            "detail": "Per-business isolated local IndexedDB database (Dexie) with FIFO offline sync queue and Capacitor Android packaging."
+          },
+          {
+            "layer": "Multi-Register Real-Time Sync",
+            "icon": "fa-solid fa-arrows-rotate",
+            "detail": "Real-time inventory reconciliation via Socket.io + Redis and transactional cash-register shift tracking."
+          },
+          {
+            "layer": "Multi-Tenant ACID Backend",
+            "icon": "fa-solid fa-server",
+            "detail": "NestJS + Prisma + PostgreSQL exposing 109 endpoints with httpOnly JWT, 4-role RBAC, idempotency keys, and Stripe."
+          },
+          {
+            "layer": "Security, Backups & CI/CD",
+            "icon": "fa-solid fa-shield-halved",
+            "detail": "Automated AES-256-GCM encrypted backups, 979 automated tests (Vitest, Jest, Supertest, Cypress), and Docker + GHCR + Traefik."
+          }
+        ],
+        "aspectosClave": [
+          "Strict multi-tenant isolation both server-side (PostgreSQL/Prisma) and client-side in per-tenant IndexedDB stores.",
+          "ACID transactional checkout guarded by idempotency keys to prevent duplicate sales during unstable connections.",
+          "High-volume Excel/CSV catalog importer handling up to 5,000 products with schema validation.",
+          "Reproducible Oracle Cloud (Linux) CI/CD pipeline using Docker, GitHub Container Registry, and Traefik in 5–7 minutes."
+        ],
+        "tags": ["React 18", "Vite", "TypeScript", "IndexedDB", "Capacitor", "NestJS", "Prisma", "PostgreSQL", "Redis", "Stripe", "Cypress", "Docker"]
+      },
+      {
+        "id": "realtime-logs",
+        "nombre": "Realtime Log Analytics",
+        "subtitulo": "High-Throughput Real-Time Log Ingestion & Streaming in Go",
+        "descripcion": "Self-contained real-time log ingestion and streaming service with an embedded web dashboard to monitor own services. Built in Go using native concurrency (goroutines + buffered channels with backpressure), WebSockets, and PostgreSQL.",
+        "contexto": "To observe self-hosted services without the operational overhead of heavy telemetry stacks, I built a lightweight Go service able to ingest thousands of events per second with controlled backpressure, PostgreSQL persistence, and live WebSocket streaming.",
+        "tipo": "repositorio",
+        "filtros": ["backend", "oss"],
+        "visualVariant": "telemetry-go",
+        "repositorio": "https://github.com/lisandro-flores/realtime-logs",
+        "metrics": [
+          { "value": "19,037", "label": "Sustained req/s" },
+          { "value": "31 ms", "label": "p99 Latency (100 clients)" },
+          { "value": "0%", "label": "Error Rate" },
+          { "value": "~46 MiB", "label": "RAM Footprint Under Load" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "HTTP Ingestion & Gin",
+            "icon": "fa-solid fa-gauge-high",
+            "detail": "Lean Go (Gin) ingestion endpoint engineered for non-blocking high-concurrency event bursts."
+          },
+          {
+            "layer": "Native Concurrency & Backpressure",
+            "icon": "fa-solid fa-microchip",
+            "detail": "Worker pool built with goroutines and bounded channels to absorb spikes while holding memory near ~46 MiB."
+          },
+          {
+            "layer": "WebSocket Streaming & UI",
+            "icon": "fa-solid fa-chart-line",
+            "detail": "Embedded web monitoring panel streaming filterable live logs over WebSockets from a single self-contained service."
+          },
+          {
+            "layer": "Persistence & Benchmark CLI",
+            "icon": "fa-solid fa-terminal",
+            "detail": "In-memory or PostgreSQL storage; local in-memory benchmark validated with a custom concurrent load-testing CLI (100 clients, 19,037 req/s, 0 failures)."
+          }
+        ],
+        "aspectosClave": [
+          "Benchmarked with a custom Go CLI and concurrent workers: 19,037 req/s, 0 failures, and 31 ms p99 latency.",
+          "Low ~46 MiB RAM footprint under stress via explicit channel buffering and backpressure control.",
+          "Self-contained deployment with an integrated live web dashboard — zero external telemetry broker required.",
+          "Container-ready architecture with Docker and structured PostgreSQL persistence."
+        ],
+        "tags": ["Go", "Gin", "WebSockets", "PostgreSQL", "Goroutines", "Channels", "Docker"]
+      },
+      {
+        "id": "petalos-mary",
+        "nombre": "Pétalos Mary",
+        "subtitulo": "Production Web Catalog & Automated PDF Editorial Engine",
+        "descripcion": "Commercial web catalog in production built with Astro 5, React 19, Tailwind CSS, and Keystatic CMS (Git-based). Includes an automated Node.js prebuild pipeline (PDFKit, Sharp, QRCode) that lays out a 20-page editorial PDF catalog with 120 WebP-optimized products.",
+        "contexto": "A floral retail brand needed its mobile web catalog and downloadable PDF brochure to stay permanently in sync without manual desktop publishing every time prices or products change. I built a single Git-backed source of truth compiling both channels automatically.",
+        "tipo": "produccion",
+        "filtros": ["saas"],
+        "visualVariant": "screenshot",
+        "imagen": "projects/petalos-mary.webp",
+        "imagenCaption": "Production storefront — petalosmary.ngicode.com",
+        "demo": "https://petalosmary.ngicode.com",
+        "metrics": [
+          { "value": "20 pages", "label": "Editorial PDF Catalog" },
+          { "value": "120", "label": "WebP-Optimized Products" },
+          { "value": "Git CMS", "label": "Keystatic Content Workflow" },
+          { "value": "E2E", "label": "Verified with Playwright" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Astro 5 + React 19 Frontend",
+            "icon": "fa-solid fa-rocket",
+            "detail": "Islands architecture for fast mobile rendering, styled with Tailwind CSS and direct WhatsApp quoting flows."
+          },
+          {
+            "layer": "Keystatic CMS (Git-based)",
+            "icon": "fa-solid fa-code-branch",
+            "detail": "Structured catalog editing stored directly in Git with zero recurring database overhead."
+          },
+          {
+            "layer": "Prebuild Editorial PDF Engine",
+            "icon": "fa-solid fa-gears",
+            "detail": "Automated Node.js pipeline using PDFKit, Sharp, and QRCode to compile a print-ready 20-page PDF catalog."
+          },
+          {
+            "layer": "Asset Pipeline & Playwright E2E",
+            "icon": "fa-solid fa-flask-vial",
+            "detail": "Batch WebP optimization for 120 product assets plus Playwright end-to-end checks on critical customer flows."
+          }
+        ],
+        "aspectosClave": [
+          "Fully automated 20-page editorial PDF layout generated at prebuild time from the same CMS product schema.",
+          "Automated Sharp image pipeline converting 120 product photos to optimized WebP for fast mobile loads.",
+          "Embedded dynamic QR codes inside the generated PDF linking print/offline readers directly to WhatsApp quotes.",
+          "Playwright E2E test suite safeguarding catalog navigation and conversion links before deployment."
+        ],
+        "tags": ["Astro 5", "React 19", "TypeScript", "Tailwind CSS", "Keystatic CMS", "PDFKit", "Sharp", "Playwright"]
+      },
+      {
+        "id": "motospeed",
+        "nombre": "MotoSpeed",
+        "subtitulo": "Offline-First GPS Telemetry PWA & Motorcycle HUD",
+        "descripcion": "Progressive Web App (PWA) and Android app (Capacitor) for offline ride tracking. Uses a Kalman filter and Exponential Moving Average (EMA) to stabilize noisy GPS readings, Web Workers for off-thread processing, IndexedDB (Dexie.js) persistence, and the Wake Lock API.",
+        "contexto": "Road GPS sensors suffer from signal jitter, speed spikes, and cellular dead zones. MotoSpeed stabilizes raw coordinates off the main thread and runs 100% offline with a high-contrast full-screen HUD interface.",
+        "tipo": "repositorio",
+        "filtros": ["offline", "oss"],
+        "visualVariant": "screenshot",
+        "imagen": "projects/motospeed.webp",
+        "imagenCaption": "Full-screen telemetry HUD dashboard view",
+        "demo": "https://velocimetro-blond.vercel.app",
+        "repositorio": "https://github.com/lisandro-flores/velocimetro",
+        "metrics": [
+          { "value": "100%", "label": "Offline-First Operation" },
+          { "value": "Kalman", "label": "Filtering + EMA Smoothing" },
+          { "value": "Workers", "label": "Off-Main-Thread Compute" },
+          { "value": "PWA+APK", "label": "Web + Android (Capacitor)" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "GPS Signal Stabilization",
+            "icon": "fa-solid fa-microchip",
+            "detail": "Kalman filter paired with Exponential Moving Average (EMA) to suppress GPS drift and noisy speed spikes."
+          },
+          {
+            "layer": "Web Workers Processing",
+            "icon": "fa-solid fa-bolt-lightning",
+            "detail": "Offloads telemetry filtering and trip aggregation to background threads so the HUD stays smooth."
+          },
+          {
+            "layer": "Offline Storage & Wake Lock",
+            "icon": "fa-solid fa-hard-drive",
+            "detail": "Local trip history in IndexedDB (Dexie.js), Service Worker caching, and Screen Wake Lock API for continuous display."
+          },
+          {
+            "layer": "Mobile Packaging & Unit Tests",
+            "icon": "fa-solid fa-mobile-screen",
+            "detail": "Android build via Capacitor and Vitest unit tests verifying signal-filtering accuracy."
+          }
+        ],
+        "aspectosClave": [
+          "Kalman + EMA signal pipeline producing stable real-time speed telemetry from noisy mobile GPS hardware.",
+          "Non-blocking Web Worker architecture keeping UI frame pacing responsive on long rides.",
+          "High-contrast full-screen HUD mode enhanced with Wake Lock API so riders never lose visibility.",
+          "Completely local IndexedDB trip persistence requiring no account or cellular connection."
+        ],
+        "tags": ["TypeScript", "Vite", "PWA", "IndexedDB", "Web Workers", "Capacitor", "Wake Lock API", "Vitest"]
+      },
+      {
+        "id": "dev-job-hub",
+        "nombre": "dev-job-hub",
+        "subtitulo": "Local-First Job Search & Technical Demand Pipeline",
+        "descripcion": "Open-source developer tooling suite featuring multi-source job search engines (Get on Board, Hireline, LinkedIn, Freehire) built with native APIs (Zero Dependencies), technical demand analytics, GitHub Actions CI, an offline Command Center, and a mobile study PWA.",
+        "contexto": "Tracking relevant engineering openings and understanding real market skill demand is usually scattered across job boards and ad-hoc spreadsheets. I built a Zero-Dependency Local-First pipeline automating aggregation, analysis, and interview prep.",
+        "tipo": "repositorio",
+        "filtros": ["offline", "oss"],
+        "visualVariant": "pipeline-cli",
+        "repositorio": "https://github.com/lisandro-flores/dev-job-hub",
+        "metrics": [
+          { "value": "4", "label": "Aggregated Job Sources" },
+          { "value": "0 deps", "label": "Native Core APIs" },
+          { "value": "Local", "label": "Offline Command Center" },
+          { "value": "CI/CD", "label": "GitHub Actions Pipeline" }
+        ],
+        "arquitectura": [
+          {
+            "layer": "Zero-Dependency Multi-Source Fetchers",
+            "icon": "fa-solid fa-network-wired",
+            "detail": "Native API connectors across Get on Board, Hireline, LinkedIn, and Freehire with zero runtime dependencies."
+          },
+          {
+            "layer": "Technical Demand Analytics",
+            "icon": "fa-solid fa-chart-line",
+            "detail": "Node.js and Python scripts analyzing stack frequency, role trends, and recurring requirements."
+          },
+          {
+            "layer": "Command Center & Study PWA",
+            "icon": "fa-solid fa-laptop-code",
+            "detail": "Offline Local-First application tracker paired with an installable mobile PWA for technical interview prep."
+          },
+          {
+            "layer": "GitHub Actions Automation",
+            "icon": "fa-solid fa-gears",
+            "detail": "Scheduled CI workflows running ingestion, data integrity checks, and static build publishing."
+          }
+        ],
+        "aspectosClave": [
+          "Zero-Dependency core architecture relying exclusively on standard runtime APIs for long-term maintainability.",
+          "Normalizes job listings from 4 tech hiring sources into a unified queryable dataset.",
+          "True Local-First workflow: tracking dashboard and mobile study PWA operate without external SaaS lock-in.",
+          "Automated GitHub Actions CI pipeline built specifically for developer job-search productivity."
+        ],
+        "tags": ["TypeScript", "Node.js", "Python", "Zero-Dep", "Local-First", "GitHub Actions", "PWA", "Open Source"]
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "frontend",
+        "categoria": "Frontend & Mobile",
+        "shortLabel": "Frontend",
+        "subtitulo": "Modular UIs, Offline-First PWAs, and hybrid mobile apps",
+        "items": ["TypeScript", "JavaScript", "React", "Angular", "Astro", "Next.js", "Vite", "Tailwind CSS", "TanStack Query (React Query)", "IndexedDB (Dexie)", "Capacitor", "HTML / CSS"]
+      },
+      {
+        "id": "backend",
+        "categoria": "Backend & Real-Time",
+        "shortLabel": "Backend",
+        "subtitulo": "Secure REST APIs, microservices, WebSockets, and concurrency",
+        "items": ["Node.js", "NestJS", "Express", "Java 17", "Spring Boot", "Go", "REST APIs", "Zod", "BullMQ", "WebSockets (Socket.io)", "Webhooks", "JWT", "RBAC"]
+      },
+      {
+        "id": "databases",
+        "categoria": "Databases & ORMs",
+        "shortLabel": "Databases",
+        "subtitulo": "Relational modeling, ACID transactions, and in-memory caching",
+        "items": ["PostgreSQL", "Supabase", "Redis", "MySQL", "SQL", "Prisma ORM", "Drizzle ORM", "Sequelize", "Spring Data JPA", "MongoDB"]
+      },
+      {
+        "id": "infrastructure",
+        "categoria": "Infrastructure & Quality",
+        "shortLabel": "Infra & QA",
+        "subtitulo": "Integration/E2E testing, observability, and containerized delivery",
+        "items": ["Docker", "Linux", "Oracle Cloud (OCI)", "Traefik", "Sentry", "Prometheus / Grafana", "Git / GitHub", "CI/CD", "Jest", "Vitest", "Supertest", "Cypress", "Playwright", "Scrum"]
+      }
+    ],
+    "formacion": [
+      {
+        "titulo": "B.Eng. in Software Development & Management",
+        "institucion": "UTTECAM",
+        "periodo": "Sep 2024 – May 2026",
+        "detalle": "Oral defense passed (Jun 2026) · Official diploma in issuance",
+        "promedio": "9.45",
+        "destacado": true
+      },
+      {
+        "titulo": "Associate Degree (TSU) in Multiplatform Software Development",
+        "institucion": "UTTECAM",
+        "periodo": "Sep 2022 – Sep 2024",
+        "detalle": "Graduated · Web, mobile, and software architecture engineering"
+      }
+    ],
+    "idiomas": [
+      {
+        "idioma": "Spanish",
+        "nivel": "Native",
+        "porcentaje": 100
+      },
+      {
+        "idioma": "English",
+        "nivel": "Technical reading & documentation",
+        "porcentaje": 65
+      }
+    ],
+    "ui": {
+      "metaTitle": "Portfolio | Lisandro Flores Ortega — Full Stack Engineer",
+      "metaDescription": "Portfolio of Lisandro Flores Ortega – Full Stack Engineer experienced in React, Angular, Node.js, NestJS, TypeScript, and Go.",
+      "skipToContent": "Skip to main content",
+      "navAriaLabel": "Primary navigation",
+      "nav": {
+        "sobre-mi": "About",
+        "experiencia": "Experience",
+        "proyectos": "Projects",
+        "skills": "Stack",
+        "formacion": "Education",
+        "contacto": "Contact"
+      },
+      "themeToLight": "Switch to light theme",
+      "themeToDark": "Switch to dark theme",
+      "themeDarkTitle": "Theme: dark",
+      "themeLightTitle": "Theme: light",
+      "langGroupAria": "Select language",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "commandTriggerLabel": "Commands",
+      "commandTriggerAria": "Open command palette (Ctrl+K or ⌘K)",
+      "heroActions": {
+        "projects": "Explore projects",
+        "cv": "View CV (PDF)",
+        "contact": "Get in touch",
+        "emailAria": "Email address",
+        "photoAlt": "Professional portrait of Lisandro Flores Ortega"
+      },
+      "sections": {
+        "about": {
+          "eyebrow": "01 // MANIFESTO",
+          "title": "Engineering built for",
+          "accent": "production"
+        },
+        "experience": {
+          "eyebrow": "02 // CAREER",
+          "title": "Experience in",
+          "accent": "operation",
+          "subtitle": "Production roles and self-initiated products with measurable impact in architecture, security, and continuous delivery."
+        },
+        "expandAll": "Expand all",
+        "collapseAll": "Collapse all",
+        "currentRole": "Current",
+        "visitPlatform": "Visit platform",
+        "projects": {
+          "eyebrow": "03 // PROJECTS",
+          "title": "Featured systems &",
+          "accent": "products",
+          "subtitle": "Filter by domain or open any case study to inspect architecture, technical decisions, and real metrics."
+        },
+        "skills": {
+          "eyebrow": "04 // TECH STACK",
+          "title": "Applied",
+          "accent": "tooling",
+          "subtitle": "Click any technology chip to inspect which projects and roles applied it in practice."
+        },
+        "skillsAllTab": "All",
+        "skillsTechCountUnit": "techs",
+        "marqueeAria": "Core stack technologies",
+        "skillsHint": "TIP // Click any technology chip below to inspect its verified project & role evidence",
+        "education": {
+          "eyebrow": "05 // EDUCATION",
+          "title": "Academic base &",
+          "accent": "languages"
+        },
+        "languagesTitle": "Languages",
+        "gpaLabel": "GPA",
+        "honorsLabel": "GPA 9.45",
+        "contact": {
+          "eyebrow": "06 // CONTACT",
+          "title": "Let's talk about your next",
+          "accent": "project"
+        }
+      },
+      "projects": {
+        "filtersAriaLabel": "Filter projects by category",
+        "filters": {
+          "all": "All",
+          "saas": "SaaS & Live",
+          "backend": "Backend",
+          "offline": "Offline / PWA",
+          "oss": "Open Source"
+        },
+        "badges": {
+          "saas": "SaaS Product",
+          "produccion": "Live Production",
+          "repositorio": "Open Source",
+          "featured": "Flagship Project"
+        },
+        "viewDetails": "Architecture & metrics",
+        "viewDemo": "Live Demo",
+        "viewRepo": "Repository",
+        "curtainInspect": "Inspect architecture",
+        "previewAriaPrefix": "Inspect architecture and details for",
+        "screenshotAltPrefix": "Screenshot of",
+        "emptyMessage": "No projects match this category.",
+        "resetFilter": "Show all projects",
+        "modal": {
+          "closeAria": "Close project details",
+          "copyLink": "Copy link",
+          "linkCopied": "Link copied!",
+          "metricsHeading": "Key metrics",
+          "overviewHeading": "Context & solution",
+          "architectureHeading": "Technical architecture",
+          "highlightsHeading": "Key engineering highlights",
+          "stackHeading": "Full tech stack",
+          "previousProject": "Previous",
+          "nextProject": "Next",
+          "ofSeparator": "of"
+        },
+        "visuals": {
+          "goLiveBadge": "GO // 0% ERRORS · 100 CLIENTS",
+          "goPipelineTitle": "Native concurrency pipeline",
+          "goThroughputLabel": "Throughput",
+          "goLatencyLabel": "p99 Latency",
+          "goErrorsLabel": "Failures",
+          "goMemoryLabel": "RAM under load",
+          "goNodes": ["HTTP / Gin", "Goroutines", "Channels", "WS + Postgres"],
+          "cliBadge": "LOCAL-FIRST · ZERO DEPS",
+          "cliPipelineTitle": "Automated multi-source pipeline",
+          "cliSourcesLabel": "Sources",
+          "cliDepsLabel": "Core deps",
+          "cliModeLabel": "Mode",
+          "cliNodes": ["4 Boards", "Native APIs", "Analytics", "Hub + PWA"]
+        }
+      },
+      "skillsEvidence": {
+        "panelAriaLabel": "Technical evidence in projects and experience",
+        "titlePrefix": "Applied evidence:",
+        "projectsHeading": "Related projects",
+        "experienceHeading": "Roles where applied",
+        "openCaseStudy": "Open case study",
+        "jumpToRole": "Jump to role",
+        "generalStackNote": "Part of my broader operational stack, though not highlighted as a primary module inside the 5 public case studies above.",
+        "closeAria": "Close evidence panel",
+        "totalMatchesLabel": "verified references"
+      },
+      "commandPalette": {
+        "dialogLabel": "Portfolio command palette",
+        "placeholder": "Jump to section, case study, or stack (e.g. Go, NestJS, NgiCaja)...",
+        "emptyMessage": "No matching commands or case studies.",
+        "closeAria": "Close command palette",
+        "navHint": "navigate",
+        "selectHint": "select",
+        "escHint": "close",
+        "groups": {
+          "navigation": "Sections",
+          "projects": "Case Studies",
+          "actions": "Quick Actions"
+        },
+        "actions": {
+          "toggleThemeToLight": "Switch to light theme",
+          "toggleThemeToDark": "Switch to dark theme",
+          "themeMetaLight": "Light",
+          "themeMetaDark": "Dark",
+          "switchLang": "Cambiar idioma a Español (ES)",
+          "copyEmail": "Copy email address",
+          "viewCv": "Open downloadable CV (PDF)",
+          "openGithub": "Open GitHub profile",
+          "openLinkedin": "Open LinkedIn profile"
+        }
+      },
+      "toast": {
+        "emailCopied": "Email copied to clipboard",
+        "linkCopied": "Case study link copied"
+      },
+      "contact": {
+        "posterHeadingBefore": "Shall we build",
+        "posterHeadingAccent": "solid",
+        "posterHeadingAfter": "software together?",
+        "lead": "Open to Full Stack / Backend roles (remote or hybrid), SaaS builds, and engineering collaborations.",
+        "copyEmailAria": "Copy email address",
+        "copy": "Copy",
+        "copied": "Copied!",
+        "sendEmail": "Send me an Email",
+        "downloadCv": "View CV (PDF)"
+      },
+      "footer": {
+        "taglineBefore": "Engineered to run in",
+        "taglineAccent": "production.",
+        "navAriaLabel": "Footer navigation",
+        "rights": "All rights reserved.",
+        "backToTop": "Top",
+        "emailAria": "Email address",
+        "commandHint": "Open Command Deck"
+      }
     }
-  ],
-  "formacion": [
-    {
-      "titulo": "Ingeniería en Desarrollo y Gestión de Software",
-      "periodo": "UTTECAM · sep 2024 – may 2026 · Protesta profesional (jun 2026) · Título en trámite · Promedio: 9.45"
-    },
-    {
-      "titulo": "TSU en Desarrollo de Software Multiplataforma",
-      "periodo": "UTTECAM · sep 2022 – sep 2024"
-    }
-  ]
+  }
 }

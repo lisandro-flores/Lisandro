@@ -1,73 +1,118 @@
-# React + TypeScript + Vite
+# Portafolio — Lisandro Flores Ortega
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio personal bilingüe (**ES / EN**) como **Full Stack Engineer** (React, Angular, Node.js, NestJS, TypeScript y Go), desplegado en GitHub Pages.
 
-Currently, two official plugins are available:
+- **Sitio en vivo:** https://lisandro-flores.github.io/Lisandro/
+- **LinkedIn:** https://www.linkedin.com/in/lisandro-flores/
+- **GitHub:** https://github.com/lisandro-flores
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Características principales
 
-## React Compiler
+- **Identidad *Engineering Telemetry v2*:** tipografía técnica moderna **Space Grotesk** + **Geist** + **Geist Mono**, escala fluida con `clamp()`, KPIs con alineación tabular visibles desde el Hero, bloque de cierre con contraste invertido (`data-surface="inverted"`), header adaptativo (`data-nav-surface`) y barra superior de progreso con física spring.
+- **Soporte bilingüe ES / EN y temas Dark / Light:** persistencia en `localStorage`, query string (`?lang=en` / `?lang=es`), inicialización previa al primer render sin parpadeo (FOUC) y contraste validado en ambas paletas.
+- **Engineering Command Deck (`⌘K` / `Ctrl+K` o `/`):** paleta de comandos bilingüe con búsqueda instantánea de secciones, casos de estudio (por nombre o stack) y acciones rápidas (tema, idioma, copiar email, CV, GitHub y LinkedIn).
+- **Casos de Estudio con Deep-Link (`?project=<id>`):** filtros por dominio con contadores, visuales híbridos (marcos de navegador + telemetría SVG en Go + pipeline CLI), cortinas `clip-path`, modal accesible con focus trap (`Esc`, `←`, `→`) y botón para copiar el enlace directo al proyecto.
+- **Interactive Stack Evidence Matrix:** en la sección de Stack Técnico, cada chip de tecnología despliega los proyectos y roles reales donde fue aplicada, con salto directo al caso de estudio o a la trayectoria.
+- **Reloj en vivo (`America/Mexico_City`):** indicador de hora local en Puebla, MX (`CST`) junto a la disponibilidad y notificaciones toast editoriales.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+- **React 19** + **TypeScript** + **Vite**
+- **Motion (`motion/react`)** con `LazyMotion` estricto y soporte completo a `prefers-reduced-motion`
+- **CSS3 + Tailwind CSS v4** con variables semánticas para modo oscuro, claro y superficies invertidas
+- **Font Awesome 6** y **Google Fonts (Space Grotesk, Geist, Geist Mono)**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Estructura del proyecto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+Lisandro/
+├── cypress/
+│   └── e2e/                    # Pruebas E2E con Cypress
+├── public/
+│   ├── projects/               # Capturas reales de proyectos con demo (WebP)
+│   ├── CV_LisandroFlores.pdf   # CV descargable
+│   ├── foto-perfil.jpg         # Fotografía de perfil
+│   └── og-image.jpg            # Imagen Open Graph (1376×768)
+├── src/
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── accordion.tsx
+│   │   │   ├── animated-shiny-text.tsx
+│   │   │   ├── badge.tsx
+│   │   │   ├── blur-fade.tsx
+│   │   │   ├── border-beam.tsx
+│   │   │   ├── button.tsx
+│   │   │   ├── CommandPalette.tsx
+│   │   │   ├── grid-pattern.tsx
+│   │   │   ├── magic-card.tsx
+│   │   │   ├── marquee.tsx
+│   │   │   ├── number-ticker.tsx
+│   │   │   ├── ProjectVisual.tsx
+│   │   │   ├── RollingText.tsx
+│   │   │   ├── SectionHeader.tsx
+│   │   │   ├── separator.tsx
+│   │   │   ├── shimmer-button.tsx
+│   │   │   ├── tabs.tsx
+│   │   │   ├── TechMarquee.tsx
+│   │   │   ├── Toast.tsx
+│   │   │   └── tooltip.tsx
+│   │   ├── Header.tsx
+│   │   ├── Inicio.tsx
+│   │   ├── SobreMi.tsx
+│   │   ├── Experiencia.tsx
+│   │   ├── Proyectos.tsx
+│   │   ├── ProjectModal.tsx
+│   │   ├── Skills.tsx
+│   │   ├── Formacion.tsx
+│   │   ├── Contacto.tsx
+│   │   └── Footer.tsx
+│   ├── data/
+│   │   ├── information.json    # Contenido bilingüe (es / en)
+│   │   └── portfolio.ts        # Exports tipados y motor de evidencia
+│   ├── i18n/
+│   │   ├── languageContext.ts
+│   │   └── LanguageProvider.tsx
+│   ├── lib/
+│   │   └── utils.ts
+│   ├── types/
+│   │   └── portfolio.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── style.css
+│   └── tailwind.css
+├── cypress.config.ts
+├── index.html
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Desarrollo local
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+# Instalar dependencias
+npm install
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Servidor de desarrollo
+npm run dev
+
+# Verificar linting
+npm run lint
+
+# Construir para producción (genera dist/)
+npm run build
+
+# Previsualizar build de producción
+npm run preview
+
+# Ejecutar pruebas E2E con Cypress
+npm run e2e
 ```
+
+## Personalización rápida
+
+1. **Contenido (perfil, métricas, experiencia, proyectos, habilidades, formación e idiomas en ES/EN):** edita `src/data/information.json`.
+2. **CV, foto de perfil y capturas:** reemplaza o agrega archivos en `public/` y actualiza su ruta en `src/data/information.json`.
+3. **Estilos y temas:** edita las variables y reglas en `src/style.css`.
+
+---
+
+© 2026 Lisandro Flores Ortega.
